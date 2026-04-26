@@ -54,7 +54,7 @@ const Contact = () => {
 
           {/* Contact Form */}
           <div className="bg-gray-800 p-8 rounded-2xl shadow-lg border border-gray-700">
-            <form className="space-y-6" action="https://formspree.io/f/xykddbdn" method="POST">
+            <form className="space-y-6" action={import.meta.env.VITE_FORMSPREE_URL} method="POST">
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-gray-400 mb-2">Name</label>
                 <input 
