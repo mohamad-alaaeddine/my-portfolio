@@ -17,7 +17,7 @@ const Contact = () => {
             
             <div className="space-y-6">
               <a 
-                href="mailto:mohamad@example.com" 
+                href="mailto:mohamad.alaaeddine@live.com" 
                 className="flex items-center gap-4 text-gray-300 hover:text-blue-400 transition-colors group"
               >
                 <div className="p-3 bg-gray-800 rounded-lg group-hover:bg-gray-700 transition-colors">
