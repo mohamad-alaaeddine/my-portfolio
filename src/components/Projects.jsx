@@ -54,14 +54,28 @@ const Projects = () => {
               </div>
             </div>
 
-            <div className="mt-8 flex justify-end">
+           <div className="mt-8 flex items-center justify-end gap-4">
+              {/* زر Live Demo يظهر فقط إذا كان هناك رابط للمشروع */}
+              {selectedProject.link && (
+                <a
+                  href={selectedProject.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 py-2 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg transition-colors font-medium flex items-center gap-2 shadow-lg shadow-emerald-900/20"
+                >
+                  Live Demo 🚀
+                </a>
+              )}
+
+              {/* زر الإغلاق (تم تغيير لونه للرمادي لكي لا يسرق الانتباه من زر المشروع) */}
               <button
                 onClick={() => setSelectedProject(null)}
-                className="px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-colors font-medium"
+                className="px-6 py-2 bg-gray-700 hover:bg-gray-600 text-white rounded-lg transition-colors font-medium"
               >
                 Schließen
               </button>
             </div>
+            
           </div>
         </div>
       )}

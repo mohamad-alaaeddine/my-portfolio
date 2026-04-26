@@ -47,7 +47,9 @@ export const projects = [
     description: 'Eine Kombination aus NotebookLM und Gemini Live – dein persönlicher KI-Sprachlehrer.', 
     color: 'border-purple-500',
     tools: 'Next.js, Gemini Live API, Gemini REST API, WebSocket, Tailwind CSS',
-    details: 'Buddy verbindet die Stärken von NotebookLM mit Gemini Live: Lernmaterialien (PDF, Bilder) werden per OCR analysiert und als Kontext für Echtzeit-Gespräche genutzt. Der Schüler wählt Zielsprache, Muttersprache und Lernmodus – und unterhält sich live mit dem KI-Lehrer per Mikrofon oder Text. Bilder können während des Gesprächs geteilt werden.'
+    details: 'Buddy verbindet die Stärken von NotebookLM mit Gemini Live: Lernmaterialien (PDF, Bilder) werden per OCR analysiert und als Kontext für Echtzeit-Gespräche genutzt. Der Schüler wählt Zielsprache, Muttersprache und Lernmodus – und unterhält sich live mit dem KI-Lehrer per Mikrofon oder Text. Bilder können während des Gesprächs geteilt werden.',
+    // Der Link zum Projekt
+    link: 'https://ai-teacher-umber-delta.vercel.app' 
   },
     { 
     title: 'Projekt Drei', 
