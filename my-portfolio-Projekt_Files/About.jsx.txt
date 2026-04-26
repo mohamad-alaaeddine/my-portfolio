@@ -1,0 +1,20 @@
+import React from 'react';
+
+const About = () => {
+  return (
+    <section id="about" className="bg-gray-800 text-white py-20 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto">
+        <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center text-blue-400">Über mich</h2>
+        <div className="max-w-3xl mx-auto text-lg text-gray-300 leading-relaxed text-center">
+          <p>
+            Ich bin ein leidenschaftlicher Junior Webentwickler mit einer großen Vorliebe für die Erstellung funktionaler und ästhetischer Websites. 
+            Mein Weg in der Webentwicklung begann mit Neugier und hat sich zu einem engagierten Streben nach nahtlosen Benutzererlebnissen entwickelt. 
+            Ich lerne gerne neue Technologien und löse Probleme durch Code.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default About;
