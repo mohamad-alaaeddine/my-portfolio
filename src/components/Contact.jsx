@@ -23,7 +23,7 @@ const Contact = () => {
                 <div className="p-3 bg-gray-800 rounded-lg group-hover:bg-gray-700 transition-colors">
                   <Mail className="w-6 h-6" />
                 </div>
-                <span className="text-lg">mohamad@example.com</span>
+                <span className="text-lg">mohamad.alaaeddine@live.com</span>
               </a>
 
               <a 
